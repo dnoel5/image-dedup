@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
+logs/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.pkl
+duplicates_log.txt
+processed_files.txt
+bad_images.txt
